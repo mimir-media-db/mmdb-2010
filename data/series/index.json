@@ -3024,6 +3024,13 @@
     "path": "data/series/diz_iz_it-2010.json"
   },
   {
+    "id": "s_dlaczego_ja",
+    "title": "Dlaczego ja?",
+    "start_year": 2010,
+    "end_year": null,
+    "path": "data/series/dlaczego_ja.json"
+  },
+  {
     "id": "s_do_dzwonka_2010",
     "title": "Do dzwonka",
     "start_year": 2010,

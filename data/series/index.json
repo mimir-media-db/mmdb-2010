@@ -280,6 +280,13 @@
     "path": "data/series/accused-2010.json"
   },
   {
+    "id": "s_accused_eine_frage_der_schuld",
+    "title": "Accused – Eine Frage der Schuld",
+    "start_year": 2010,
+    "end_year": 2012,
+    "path": "data/series/accused_eine_frage_der_schuld.json"
+  },
+  {
     "id": "s_adaalat",
     "title": "Adaalat",
     "start_year": 2010,

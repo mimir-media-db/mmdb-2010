@@ -168,6 +168,20 @@
     "path": "data/series/3three-2010.json"
   },
   {
+    "id": "s_4_daughters",
+    "title": "4 Daughters",
+    "start_year": 2010,
+    "end_year": 2010,
+    "path": "data/series/4_daughters.json"
+  },
+  {
+    "id": "s_4_gifts_the_gifts",
+    "title": "4 Gifts ／ The Gifts",
+    "start_year": 2010,
+    "end_year": 2010,
+    "path": "data/series/4_gifts_the_gifts.json"
+  },
+  {
     "id": "s_40_y_tantos",
     "title": "40 y Tantos",
     "start_year": 2010,
